@@ -1,0 +1,17 @@
+{
+  "name": "vechain-mnemonic-to-keylist",
+  "version": "1.0.1",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "vechain-mnemonic-to-keylist": "index.js"
+  },
+  "files": [
+    "index.js",
+    "package.json",
+    "README.md"
+  ],
+  "dependencies": {
+    "@vechain/sdk-core": "^2.0.4"
+  }
+}
